@@ -1,0 +1,44 @@
+Agent Reach
+Copyright (c) 2025 Agent Eyes
+
+Licensed under the MIT License (see LICENSE).
+
+This repository ("agent-reach-antigravity") is an independent, non-official
+Google Antigravity plugin packaging based on:
+
+  Project:  Agent Reach (v1.6.3)
+  Author:   Neo Reid (@iamneopan / Panniantong)
+  Source:   https://github.com/Panniantong/Agent-Reach
+  Commit:   6b0b283ef90c6078ba1e49d84bfd8b1b24b05722 (2026-12-28)
+  Website:  https://agent-reach.ai
+  License:  MIT License
+
+Summary of changes / additions in this package:
+- Copied verbatim from upstream: LICENSE, docs/assets/logo-1.svg (as
+  assets/logo.svg), skills/agent-reach/references/*,
+  skills/agent-reach/scripts/transcribe_xiaoyuzhou.sh, and upstream docs
+  under docs/upstream-*.md.
+- Rendered using upstream's own agent_reach.runtime.manage.render_skill():
+  - skills/agent-reach/SKILL.md (English, v1.6.3, full 14-channel table)
+  - skills/agent-reach/references/SKILL_zh.md (Chinese, v1.6.3, full 14-channel table)
+- Added for native Google Antigravity plugin compatibility & attribution:
+  - plugin.json, rules/AGENTS.md, mcp_config.json.example
+  - scripts/install.mjs, scripts/install.ps1, scripts/install.sh
+  - README.md, CREDITS.md, NOTICE, .gitignore
+
+Upstream third-party projects credited by Agent Reach:
+- OpenCLI: https://github.com/jackwener/opencli
+- bili-cli: https://github.com/public-clis/bilibili-cli
+- boss-agent-cli: https://github.com/can4hou6joeng4/boss-agent-cli
+- yt-dlp: https://github.com/yt-dlp/yt-dlp
+- Jina Reader: https://github.com/jina-ai/reader
+- Exa: https://exa.ai
+
+--- GOOD-FAITH COMMUNITY NOTICE & CONTACT ---
+This free adaptation (Agent-Reach-Antigravity) is shared solely to help people use
+Panniantong/Agent-Reach (https://github.com/Panniantong/Agent-Reach) inside Google Antigravity —
+never to harm, impersonate, or take credit away from the original creators.
+All original credit belongs to: Neo Reid (@iamneopan / Agent Eyes).
+For any issue, attribution correction, or removal request, contact:
+  29.sandesh.work@gmail.com
+--- END GOOD-FAITH NOTICE ---

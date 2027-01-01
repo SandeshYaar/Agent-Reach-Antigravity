@@ -1,0 +1,21 @@
+{
+  "name": "agent-reach-antigravity",
+  "displayName": "Agent Reach for Antigravity",
+  "version": "1.6.3",
+  "description": "Read-only internet access skill for AI agents from Panniantong/Agent-Reach v1.6.3 (MIT, by Neo Reid / Agent Eyes): search and read GitHub, YouTube transcripts, Reddit, X/Twitter, Bilibili, Xiaohongshu, V2EX, Xueqiu, LinkedIn, Boss Zhipin, Instagram, Facebook, Xiaoyuzhou podcasts, and the web.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Pull the transcript from this YouTube video and summarize the key takeaways",
+    "Check how Agent Reach is doing and which channels are active right now",
+    "Read this GitHub issue or V2EX/Reddit thread and summarize the top replies"
+  ],
+  "author": {
+    "name": "Neo Reid (@iamneopan / Panniantong) — Antigravity plugin packaging",
+    "url": "https://github.com/Panniantong/Agent-Reach"
+  },
+  "homepage": "https://github.com/Panniantong/Agent-Reach",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Panniantong/Agent-Reach"
+  }
+}

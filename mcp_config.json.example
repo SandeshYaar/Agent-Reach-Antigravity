@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "agent-reach-cloud": {
+      "url": "https://agent-reach.ai/mcp/"
+    }
+  }
+}
